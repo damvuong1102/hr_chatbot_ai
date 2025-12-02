@@ -1,0 +1,168 @@
+[
+  {
+    "comment": "=== PHẦN 1: KHỐI (BUSINESS UNIT) ==="
+  },
+  {
+    "type": "khoi",
+    "name": "BGĐ Thường trực",
+    "full_name": "Ban Giám Đốc Thường trực",
+    "description": "Bộ phận lãnh đạo cấp cao nhất, đưa ra chiến lược và chỉ đạo hoạt động toàn tập đoàn.",
+    "keywords": ["sếp tổng", "lãnh đạo", "chỉ đạo", "chiến lược", "họp giao ban"]
+  },
+  {
+    "type": "khoi",
+    "name": "BO",
+    "full_name": "Back Office",
+    "description": "Khối hỗ trợ vận hành (Văn phòng), bao gồm các chức năng: Hành chính, Nhân sự, Kế toán, Pháp chế, IT nội bộ.",
+    "keywords": ["hành chính", "giấy tờ", "hỗ trợ", "lương", "nhân sự", "pháp lý"]
+  },
+  {
+    "type": "khoi",
+    "name": "Digital",
+    "full_name": "Digital Media & Technology",
+    "description": "Khối phát triển nền tảng số, mạng xã hội, ứng dụng và công nghệ.",
+    "keywords": ["công nghệ", "mạng xã hội", "app", "web", "online", "kỹ thuật số"]
+  },
+  {
+    "type": "khoi",
+    "name": "Sản xuất",
+    "full_name": "Production House",
+    "description": "Khối chịu trách nhiệm sáng tạo và sản xuất nội dung (Show truyền hình, Video, Livestream).",
+    "keywords": ["quay phim", "dựng phim", "content", "nội dung", "studio", "phim trường"]
+  },
+  {
+    "comment": "=== PHẦN 2: PHÒNG BAN (DEPARTMENT) - GIẢI NGHĨA TỪ VIẾT TẮT ĐẶC THÙ ==="
+  },
+  {
+    "type": "phong",
+    "name": "NetDev",
+    "full_name": "Network Development",
+    "description": "Phòng phát triển mạng lưới đa kênh (MCN), quản lý các kênh YouTube/Facebook và Creator.",
+    "keywords": ["mcn", "network", "youtube", "quản lý kênh", "tăng view"]
+  },
+  {
+    "type": "phong",
+    "name": "Shoppertainment",
+    "full_name": "Shopping + Entertainment",
+    "description": "Phòng kết hợp giữa giải trí và thương mại điện tử (Livestream bán hàng).",
+    "keywords": ["livestream bán hàng", "thương mại điện tử", "tiktok shop", "bán hàng"]
+  },
+  {
+    "type": "phong",
+    "name": "Doctor Network",
+    "full_name": "Doctor Network (Dự án/Công ty con)",
+    "description": "Đơn vị phát triển mạng lưới y tế, bác sĩ và nội dung sức khỏe.",
+    "keywords": ["sức khỏe", "y tế", "bác sĩ", "khám bệnh"]
+  },
+  {
+    "type": "phong",
+    "name": "S&E",
+    "full_name": "Sports & Entertainment",
+    "description": "Kinh doanh và phát triển đối tác mảng Thể thao và Giải trí.",
+    "keywords": ["thể thao", "giải trí", "sự kiện thể thao"]
+  },
+  {
+    "comment": "=== PHẦN 3: TEAM (CHI TIẾT) & MAPPING ĐỊA ĐIỂM ==="
+  },
+  {
+    "type": "team",
+    "name": "Quản lý NS HN",
+    "full_name": "Quản lý Nhân sự Hà Nội",
+    "description": "Team phụ trách tuyển dụng, C&B và quan hệ lao động tại chi nhánh Hà Nội.",
+    "keywords": ["tuyển dụng hà nội", "lương hà nội", "hr hà nội"],
+    "location_code": "HN"
+  },
+  {
+    "type": "team",
+    "name": "Quản lý NS HCM",
+    "full_name": "Quản lý Nhân sự Hồ Chí Minh",
+    "description": "Team phụ trách tuyển dụng, C&B và quan hệ lao động tại trụ sở Hồ Chí Minh.",
+    "keywords": ["tuyển dụng hcm", "lương hcm", "hr hcm"],
+    "location_code": "HCM"
+  },
+  {
+    "type": "team",
+    "name": "Kế toán QT",
+    "full_name": "Kế toán Quản trị",
+    "description": "Team chuyên phân tích số liệu tài chính phục vụ ra quyết định nội bộ (không phải kế toán thuế).",
+    "keywords": ["báo cáo nội bộ", "phân tích tài chính", "chi phí", "dòng tiền"]
+  },
+  {
+    "type": "team",
+    "name": "Marketing (DN)",
+    "full_name": "Marketing Doctor Network",
+    "description": "Team Marketing chuyên trách cho dự án Doctor Network.",
+    "keywords": ["marketing sức khỏe", "quảng cáo bác sĩ", "pr doctor network"]
+  },
+  {
+    "type": "team",
+    "name": "Sales & PNS",
+    "full_name": "Sales & Partnership",
+    "description": "Team Kinh doanh và Quan hệ đối tác (Tài trợ, hợp tác chiến lược).",
+    "keywords": ["bán hàng", "tài trợ", "booking", "hợp đồng", "doanh số"]
+  },
+  {
+    "type": "team",
+    "name": "SX & PH PNS Báo Đài",
+    "full_name": "Sản xuất & Phát hành - Partnership Báo Đài",
+    "description": "Team sản xuất nội dung và phân phối lên các kênh báo chí, đài truyền hình đối tác.",
+    "keywords": ["truyền hình", "báo chí", "phát sóng", "hợp tác đài"]
+  },
+  {
+    "type": "team",
+    "name": "Team Content Category - Love",
+    "description": "Team sản xuất chuyên sâu các nội dung về Tình yêu, Hẹn hò (VD: Bạn Muốn Hẹn Hò).",
+    "keywords": ["hẹn hò", "tình yêu", "ghép đôi", "dating", "love"]
+  },
+  {
+    "type": "team",
+    "name": "Team Content Category - Family",
+    "description": "Team sản xuất chuyên sâu các nội dung về Gia đình (VD: Vợ Chồng Son, Mẹ Chồng Nàng Dâu).",
+    "keywords": ["gia đình", "vợ chồng", "mẹ chồng", "nuôi dạy con"]
+  },
+  {
+    "type": "team",
+    "name": "R&D",
+    "full_name": "Research and Development",
+    "description": "Nghiên cứu và phát triển các format chương trình mới hoặc công nghệ mới.",
+    "keywords": ["nghiên cứu", "phát triển", "format mới", "sáng tạo"]
+  },
+  {
+    "type": "team",
+    "name": "Hành chính HN",
+    "full_name": "Hành chính Hà Nội",
+    "description": "Team quản lý văn phòng phẩm, cơ sở vật chất tại văn phòng Hà Nội.",
+    "location_code": "HN"
+  },
+  {
+    "type": "team",
+    "name": "Hành chính HCM",
+    "full_name": "Hành chính Hồ Chí Minh",
+    "description": "Team quản lý văn phòng phẩm, cơ sở vật chất tại văn phòng Hồ Chí Minh.",
+    "location_code": "HCM"
+  },
+  {
+    "comment": "=== PHẦN 4: ĐỊA ĐIỂM (LOCATION MAPPING) ==="
+  },
+  {
+    "type": "location",
+    "name": "MCV Complex (Q7, HCM)",
+    "address": "Lô B7, Đường 19A, KCX Tân Thuận, Phường Tân Thuận Đông, Quận 7, TP. HCM",
+    "short_code": "HCM",
+    "description": "Trụ sở chính (Headquarter), nơi tập trung khối Sản xuất, Studio và BO."
+  },
+  {
+    "type": "location",
+    "name": "187 Nguyễn Lương Bằng (Hà Nội)",
+    "address": "Tầng văn phòng F3, Tòa nhà 187 Nguyễn Lương Bằng, Phường Quang Trung, Quận Đống Đa, TP. Hà Nội",
+    "short_code": "HN",
+    "description": "Văn phòng chi nhánh Hà Nội."
+  },
+  {
+    "type": "location",
+    "name": "140/1 Lý Chính Thắng (Q3, HCM)",
+    "address": "VP 302, Số 140/1 Lý Chính Thắng, Phường Võ Thị Sáu, Quận 3, TP. HCM",
+    "short_code": "HCM",
+    "description": "Văn phòng vệ tinh tại trung tâm thành phố."
+  }
+]

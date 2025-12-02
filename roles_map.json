@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "project": "HR Data Standardization",
+    "version": "1.0",
+    "author": "Gemini - HR Data Specialist",
+    "created_at": "2023-10-27"
+  },
+  "part_A_title_grouping": {
+    "strategy": "Keyword-based Classification (Ưu tiên từ khóa dài trước)",
+    "groups": [
+      {
+        "standard_group": "Board of Management (BOM)",
+        "description": "Ban lãnh đạo cấp cao và Cố vấn.",
+        "keywords": [
+          "Tổng Giám đốc", "CEO", "Founder", "Co-Founder", 
+          "Giám đốc điều hành", "Cố vấn", "Advisor", "Chủ tịch"
+        ]
+      },
+      {
+        "standard_group": "Sales & Account Management",
+        "description": "Phụ trách doanh thu, quan hệ khách hàng và đối ngoại.",
+        "keywords": [
+          "Account", "Sales", "Kinh doanh", "Business Development", 
+          "BD", "CS", "Customer Service", "Partnership", "Đối ngoại"
+        ]
+      },
+      {
+        "standard_group": "Technology & Product",
+        "description": "Nhóm kỹ thuật, phát triển sản phẩm và hạ tầng CNTT.",
+        "keywords": [
+          "Developer", "Engineer", "Lập trình", "IT", "Helpdesk", 
+          "System", "Product Owner", "Product Manager", "Tester", "QA/QC", "Tech Lead"
+        ]
+      },
+      {
+        "standard_group": "Content & Creative",
+        "description": "Sản xuất nội dung, hình ảnh, video.",
+        "keywords": [
+          "Editor", "Biên tập", "Content", "Writer", "Copywriter",
+          "Designer", "Thiết kế", "Artist", "Producer", 
+          "Dựng phim", "Quay phim", "Cameraman", "Video", "Creative"
+        ]
+      },
+      {
+        "standard_group": "Operations & General Affairs",
+        "description": "Vận hành văn phòng, kho bãi, an ninh.",
+        "keywords": [
+          "Lái xe", "Driver", "Bảo vệ", "Security", "Thủ kho", 
+          "Warehouse", "Tạp vụ", "Hành chính", "Admin", "Receptionist", "Lễ tân"
+        ]
+      },
+      {
+        "standard_group": "Back Office (HR/Finance/Legal)",
+        "description": "Khối hỗ trợ: Nhân sự, Kế toán, Pháp chế.",
+        "keywords": [
+          "HR", "Nhân sự", "Tuyển dụng", "C&B", "L&D",
+          "Kế toán", "Accountant", "Finance", "Tài chính", "Thu ngân",
+          "Legal", "Pháp chế", "Luật sư"
+        ]
+      }
+    ],
+    "fallback_group": "Other / Unclassified"
+  },
+  "part_B_manager_name_cleaning": {
+    "step_1_alias_mapping": {
+      "description": "Thay thế các cụm từ viết tắt hoặc tên gọi thân mật thành tên đầy đủ có trong DB nhân sự trước khi tách.",
+      "mapping_dictionary": {
+        "BGĐ (Anh Liêm - Chị Thanh Thủy)": "Phạm Từ Liêm/Nguyễn Thị Thanh Thủy",
+        "Anh Liêm": "Phạm Từ Liêm",
+        "Chị Thanh Thủy": "Nguyễn Thị Thanh Thủy",
+        "Chị Thủy": "Nguyễn Thị Thanh Thủy",
+        "Chị Hằng Nga": "Nguyễn Thị Hằng Nga",
+        "Anh Tuấn": "Bùi Anh Tuấn"
+      }
+    },
+    "step_2_splitting_rules": {
+      "description": "Quy tắc tách chuỗi thành danh sách (List) dựa trên các ký tự phân cách hỗn loạn.",
+      "regex_pattern": "[\\/\\,\\&\\-]|(\\s+và\\s+)|(\\s+-\\s+)",
+      "python_logic_pseudocode": "re.split(r'[\\/\\,\\&]|\\s\\-\\s', normalized_string)"
+    },
+    "step_3_normalization": {
+      "description": "Làm sạch từng tên sau khi tách.",
+      "actions": [
+        "Trim whitespace (xóa khoảng trắng thừa đầu cuối)",
+        "Remove Title Prefixes (Xóa: Mr, Ms, Anh, Chị, Ông, Bà nếu còn sót)",
+        "Capitalize Words (Viết hoa chữ cái đầu mỗi từ)"
+      ],
+      "remove_prefixes_regex": "^(Mr\\.|Ms\\.|Anh|Chị|Ông|Bà)\\s+"
+    }
+  },
+  "example_output_transformation": [
+    {
+      "input_raw": "BGĐ (Anh Liêm - Chị Thanh Thủy)",
+      "process": "Alias Map -> 'Phạm Từ Liêm/Nguyễn Thị Thanh Thủy' -> Split('/')",
+      "output_final": ["Phạm Từ Liêm", "Nguyễn Thị Thanh Thủy"]
+    },
+    {
+      "input_raw": "Trần Thị Thu Hà, Vũ Thị Khánh Linh",
+      "process": "Split(',') -> Trim",
+      "output_final": ["Trần Thị Thu Hà", "Vũ Thị Khánh Linh"]
+    },
+    {
+      "input_raw": "Phạm Từ Liêm/Bùi Anh Tuấn",
+      "process": "Split('/') -> Trim",
+      "output_final": ["Phạm Từ Liêm", "Bùi Anh Tuấn"]
+    }
+  ]
+}
